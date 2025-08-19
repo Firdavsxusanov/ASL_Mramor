@@ -1,6 +1,11 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-
+import stolechnica from "../assets/stoleshnica5.jpg";
+import oyna1 from "../assets/oyna1.jpg";
+import lestnisa from "/src/assets/lestnisa.jpg"
+import kamini from "/src/assets/kamini.jpg"
+import fasad from "/src/assets/fasad.jpg"
+import bathroom from "/src/assets/vana.jpg"
 const Service = () => {
   const { t } = useTranslation();
 
@@ -8,37 +13,37 @@ const Service = () => {
     {
       title: t("service.items.stone.title"),
       text: t("service.items.stone.text"),
-      img: "/src/assets/stoleshnica5.jpg",
+      img: stolechnica,
       reverse: false,
     },
     {
       title: t("service.items.window.title"),
       text: t("service.items.window.text"),
-      img: "/src/assets/oyna1.jpg",
+      img: oyna1,
       reverse: true,
     },
     {
       title: t("service.items.stairs.title"),
       text: t("service.items.stairs.text"),
-      img: "/src/assets/lestnisa.jpg",
+      img: lestnisa,
       reverse: false,
     },
     {
       title: t("service.items.fireplace.title"),
       text: t("service.items.fireplace.text"),
-      img: "/src/assets/kamini.jpg",
+      img: kamini,
       reverse: true,
     },
     {
       title: t("service.items.facade.title"),
       text: t("service.items.facade.text"),
-      img: "/src/assets/fasad.jpg",
+      img: fasad,
       reverse: false,
     },
     {
       title: t("service.items.bathroom.title"),
       text: t("service.items.bathroom.text"),
-      img: "/src/assets/vana.jpg",
+      img: bathroom,
       reverse: true,
     },
   ];

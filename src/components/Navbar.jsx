@@ -3,6 +3,7 @@ import { useState, useEffect } from "react"
 import header from "../assets/header.jpg"
 import { useTranslation } from "react-i18next";
 import LanguageSwitcher from './LanguageSwitcher'
+import logo from '../assets/asl mramor.jpg'
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false)
   const { t } = useTranslation();
@@ -93,7 +94,7 @@ const Navbar = () => {
               className="flex-shrink-0"
             >
               <img
-                src="/src/assets/asl mramor.jpg"
+                src={logo}
                 className="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full object-cover border-2 border-yellow-600/50 shadow-lg"
                 alt="ASL MRAMOR"
               />

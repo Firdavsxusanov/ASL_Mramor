@@ -7,15 +7,23 @@ import { Navigation, Autoplay } from "swiper/modules" // 🔥 Autoplay qo'shildi
 import "swiper/css"
 import "swiper/css/navigation"
 
+import travertin2 from "../assets/travertin-2.jpg"
+import travertin4 from "../assets/travertin-4.jpg"
+import travertin3 from "../assets/travertin-3.jpg"
+
+import zinalar1 from "../assets/zinalar-1.jpg"
+import zinalar2 from "../assets/zinalar-2.jpg"
+
+import fantan from "../assets/fantan-4.jpg"
 const Rabota = () => {  
   const { t } = useTranslation()
   const images = [
-    "/src/assets/travertin-2.jpg",
-    "/src/assets/travertin-3.jpg",
-    "/src/assets/travertin-4.jpg",
-    "/src/assets/zinalar-1.jpg",
-    "/src/assets/zinalar-3.jpg",
-    "/src/assets/fantan-4.jpg",
+    travertin2,
+    travertin3,
+    travertin4,
+    zinalar1,
+    zinalar2,
+    fantan,
   ]
 
   const [isOpen, setIsOpen] = useState(false)

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-
+import logo from '../assets/Логотип ASL MRAMOR.UZ.png'
 const Logo = () => {
     const {t} = useTranslation()
   return (
@@ -19,7 +19,7 @@ const Logo = () => {
           viewport={{ once: true }}
         >
           <img
-            src="/src/assets/Логотип ASL MRAMOR.UZ.png"
+            src={logo}
             alt="ASL MRAMOR Logo"
             className="w-40 md:w-56 lg:w-64 object-contain"
           />
