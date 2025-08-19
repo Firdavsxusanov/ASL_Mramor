@@ -49,7 +49,7 @@ const Contact = () => {
           </a>
 
           {/* Telegram */}
-          <a href="https://t.me/sanjar6464" target="_blank" rel="noopener noreferrer" className="block">
+          <a href="https://t.me/mramor_marmar_balyasina_granit" target="_blank" rel="noopener noreferrer" className="block">
             <div className="bg-white rounded-2xl p-6 shadow-lg border hover:shadow-xl transition-all">
               <div className="inline-flex p-3 rounded-xl bg-blue-50 mb-4">
                 <Send className="w-6 h-6 text-blue-600" />
@@ -57,7 +57,7 @@ const Contact = () => {
               <h3 className="font-semibold text-gray-900 mb-2">
                 {t("contact.telegram")}
               </h3>
-              <p className="text-blue-600 font-medium">@sanjar6464</p>
+              <p className="text-blue-600 font-medium">@mramor_marmar_balyasina_granit</p>
             </div>
           </a>
 
@@ -85,7 +85,7 @@ const Contact = () => {
               {t("contact.address")}
             </p>
             <a
-              href="https://yandex.uz/maps/-/CHxU5N6r"
+              href="https://yandex.uz/maps/-/CHx4vO6n"
               target="_blank"
               className="inline-flex items-center mt-4 px-4 py-2 bg-red-600 text-white rounded-lg"
             >
