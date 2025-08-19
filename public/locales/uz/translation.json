@@ -1,0 +1,84 @@
+{
+    "navbar":{
+        "about":"Biz Haqimizda",
+        "stone":"Natural Tosh",
+        "service":"Xizmatlar",
+        "work":"Ishlar",
+        "contact":"Aloqa",
+        "header":"Tabiiy toshdan mahsulotlar ishlab chiqarish",
+        "header-button":"Biz bilan boglanish"
+    },
+    "logo":{
+        "header-h1":"ASL MRAMOR — ko‘p yillik tajribaga ega va o‘z ishlab chiqarishiga ega bo‘lgan tabiiy tosh mahsulotlari ustaxonasi.",
+        "header-p":"Biz ko‘p yillar davomida marmar, granit, travertin, oniks va boshqa tabiiy toshlarni qayta ishlashga ixtisoslashganmiz. MRAMOR.RU o‘z ishiga bo‘lgan ta’mi va muhabbati bilan eng nafis interyerlar uchun premium yechimlarni yaratadi. Biz butun dunyodan noyob tabiiy tosh kolleksiyasini to‘pladik, uni qayta ishlash uchun eng yaxshi uskunalarni o‘rnatdik va mijozning har qanday g‘oyasini amalga oshirishga qodir yuqori malakali jamoani tayyorladik."
+    },
+    "stone": {
+        "stone-h1": "Tabiiy tosh",
+        "stone-p": "Afzalliklarimizdan biri — o‘zimizning tabiiy tosh plitalar omborimiz borligi, unda marmar, granit va boshqa toshlarning keng tanlovi mavjud. Bundan tashqari, biz bir nechta ishonchli hamkorlar bilan ishlaymiz, shuning uchun har qanday dizayn yechimi uchun eng yaxshi materiallarni tanlay olamiz.",
+        "stone-1": "Marmar",
+        "stone-2": "Granit",
+        "stone-3": "Travertin",
+        "stone-4": "Oniks"
+    },
+        "service": {
+          "title": "Biz nima qila olamiz",
+          "desc": "Ko‘p yillik tajribamiz davomida biz tasavvur qilsa bo‘ladigan deyarli hamma narsani yaratdik. Siz bizga istalgan murakkablikdagi loyiha bilan murojaat qilishingiz mumkin — biz siz uchun ideal yechim topamiz.",
+          "items": {
+            "stone": {
+              "title": "Stoleshnitsalar",
+              "text": "Tabiiy toshdan tayyorlangan stoleshnitsa — bu oshxona uchun zamonaviy dekor elementi va qulay ish yuzasidir."
+            },
+            "window": {
+              "title": "Podokonnilar",
+              "text": "Tabiiy tosh podokonnilar go‘zal naqsh va ranglarga ega bo‘lib, interyer bilan ajoyib uyg‘unlashadi."
+            },
+            "stairs": {
+              "title": "Zinapoyalar",
+              "text": "Granit va marmardan yasalgan zinapoyalar ofis binosi yoki dala hovli uchun mukammal yechimdir."
+            },
+            "fireplace": {
+              "title": "Kaminlar",
+              "text": "Marmar bilan qoplangan kamin interyerda juda mashhur yechim. U mustahkam va uzoq muddat xizmat qiladi."
+            },
+            "facade": {
+              "title": "Fasadlar",
+              "text": "Tabiiy tosh bilan qoplangan fasad binoni himoya qiladi va unga zamonaviy ko‘rinish beradi."
+            },
+            "bathroom": {
+              "title": "Hammomlar",
+              "text": "Har bir marmar yoki granitdan tayyorlangan hammom noyob bo‘lib, boshqa hech biriga o‘xshamaydi."
+            }
+          }
+        },
+        "contact": {
+    "title": "Biz bilan bog'laning",
+    "subtitle": "Savollaringiz bormi? Biz sizga yordam berishga tayyormiz. Quyidagi usullar orqali biz bilan bog'laning.",
+    "phone": "Telefon",
+    "instagram": "Instagram",
+    "telegram": "Telegram",
+    "facebook": "Facebook",
+    "addressTitle": "Bizning manzil",
+    "address": "улица Самарбону, 7\nTashkent, Uzbekistan",
+    "viewMap": "Xaritada ko'rish",
+    "workTime": "Ish vaqti",
+    "monFri": "Dushanba - Juma:",
+    "sat": "Shanba:",
+    "sun": "Yakshanba:",
+    "rest": "Biz dam olishlarsiz ishlaymiz",
+    "location": "Bizning joylashuv",
+    "ctaTitle": "Loyihangizni muhokama qilaylikmi?",
+    "ctaText": "Biz sizning g'oyalaringizni amalga oshirishga yordam beramiz. Bugun biz bilan bog'laning!",
+    "ctaBtn": "Hoziroq qo'ng'iroq qiling"
+  },
+  "workTitle": "Ishlarimiz",
+  "workDesc": "Biz sifatimizga ishonamiz va barcha loyihalarimiz bilan faxrlanamiz, eng yaxshilarini esa galereyamizda ko'rishingiz mumkin.",
+  "galleryImage": "Galereya rasmi {{number}}",
+    "footer": {
+      "companyInfo": "Yuqori sifatli mramor va tabiiy tosh materiallari bilan xizmat ko'rsatamiz",
+      "contactTitle": "Aloqa",
+      "address": "улица Самарбону, 7, Ташкент",
+      "socialTitle": "Ijtimoiy tarmoqlar",
+      "rights": "© 2024 ASL Mramor. Barcha huquqlar himoyalangan."
+    }
+  
+}

@@ -1,0 +1,84 @@
+{
+    "navbar": {
+      "about": "About Us",
+      "stone": "Natural Stone",
+      "service": "Services",
+      "work": "Works",
+      "contact": "Contact",
+      "header": "Manufacturing products from natural stone",
+      "header-button": "Contact Us"
+    },
+    "logo": {
+      "header-h1": "ASL MRAMOR — a natural stone workshop with many years of experience and its own production.",
+      "header-p": "We have specialized for many years in processing marble, granite, travertine, onyx, and other natural stones. MRAMOR.RU creates premium solutions for the most refined interiors with taste and love for the craft. We have collected a unique collection of natural stones from all over the world, installed the best equipment for processing, and trained a highly qualified team capable of bringing any client’s idea to life."
+    },
+      "stone": {
+        "stone-h1": "Natural stone",
+        "stone-p": "One of our advantages is the availability of our own warehouse of natural stone slabs with a rich assortment of marble, granite, and other stones. In addition, we work with a number of reliable partners, so for any design solution we can always select the best materials.",
+        "stone-1": "Marble",
+        "stone-2": "Granite",
+        "stone-3": "Travertine",
+        "stone-4": "Onyx"
+      },
+      "service": {
+    "title": "What we can do",
+    "desc": "Over the years, we have created almost everything imaginable. You can come to us with a project of any complexity — we will find the perfect solution for you.",
+    "items": {
+      "stone": {
+        "title": "Countertops",
+        "text": "A natural stone countertop is a stylish kitchen decor element and a practical surface for cooking."
+      },
+      "window": {
+        "title": "Window sills",
+        "text": "Natural stone window sills have beautiful patterns, a rich color palette, and blend perfectly with interiors."
+      },
+      "stairs": {
+        "title": "Stairs",
+        "text": "Granite and marble stairs can be used for office buildings or private cottages."
+      },
+      "fireplace": {
+        "title": "Fireplaces",
+        "text": "A marble fireplace finish is a popular choice. The material is durable, elegant, and long-lasting."
+      },
+      "facade": {
+        "title": "Facades",
+        "text": "A natural stone facade protects the building and gives it a stylish appearance."
+      },
+      "bathroom": {
+        "title": "Bathrooms",
+        "text": "Each granite or marble bathroom is unique and exclusive, with no two alike."
+      }
+    }
+  },
+    "contact": {
+    "title": "Get in touch",
+    "subtitle": "Have questions? We are ready to help. Contact us through the following methods.",
+    "phone": "Phone",
+    "instagram": "Instagram",
+    "telegram": "Telegram",
+    "facebook": "Facebook",
+    "addressTitle": "Our address",
+    "address": "Samarbonu street, 7\nTashkent, Uzbekistan",
+    "viewMap": "View on map",
+    "workTime": "Working hours",
+    "monFri": "Monday - Friday:",
+    "sat": "Saturday:",
+    "sun": "Sunday:",
+    "rest": "We work without days off",
+    "location": "Our location",
+    "ctaTitle": "Shall we discuss your project?",
+    "ctaText": "We will help bring your ideas to life. Contact us today!",
+    "ctaBtn": "Call now"
+  },
+  "workTitle": "Works",
+  "workDesc": "We are confident in our quality and proud of every project without exception, and you can view the best of them in our gallery.",
+  "galleryImage": "Gallery image {{number}}",
+  "footer": {
+    "companyInfo": "We provide services with high-quality marble and natural stone materials",
+    "contactTitle": "Contact",
+    "address": "Samarbonu street, 7, Tashkent",
+    "socialTitle": "Social networks",
+    "rights": "© 2024 ASL Mramor. All rights reserved."
+  }
+  }
+  
