@@ -164,60 +164,66 @@ const Navbar = () => {
 
           {/* Mobile Navigation */}
           {isMenuOpen && ( 
-          <motion.div
-            className="lg:hidden mt-4 pb-4 border-t border-white/20"
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            transition={{ delay: 0.3 }}
+  <motion.div
+    className="lg:hidden mt-4 pb-4 border-t border-white/20"
+    initial={{ opacity: 0, height: 0 }}
+    animate={{ opacity: 1, height: "auto" }}
+    transition={{ delay: 0.3 }}
+  >
+    <ul className="flex flex-col gap-4 mt-4">
+      {[
+        { href: "#about", text: "Biz Haqimizda" },
+        { href: "#tosh", text: "Natural Tosh" },
+        { href: "#xizmat", text: "Xizmatlar" },
+        { href: "#ish", text: "Ishlar" },
+        { href: "#contact", text: "Aloqa" },
+      ].map((item, index) => (
+        <motion.li
+          key={item.href}
+          initial={{ opacity: 0, x: -20 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ delay: index * 0.1 + 0.5 }}
+        >
+          <a
+            href={item.href}
+            onClick={() => setIsMenuOpen(false)}
+            className="text-white font-medium text-lg block py-2 hover:text-yellow-600 transition-colors"
           >
-            <ul className="flex flex-col gap-4 mt-4">
-              {[
-                { href: "#about", text: "Biz Haqimizda" },
-                { href: "#tosh", text: "Natural Tosh" },
-                { href: "#xizmat", text: "Xizmatlar" },
-                { href: "#ish", text: "Ishlar" },
-                { href: "#contact", text: "Aloqa" },
-              ].map((item, index) => (
-                <motion.li
-                  key={item.href}
-                  initial={{ opacity: 0, x: -20 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: index * 0.1 + 0.5 }}
-                >
-                  <a
-                    href={item.href}
-                    onClick={() => setIsMenuOpen(false)}
-                    className="text-white font-medium text-lg block py-2 hover:text-yellow-600 transition-colors"
-                  >
-                    {item.text}
-                  </a>
-                </motion.li>
-              ))}
-            </ul>
+            {item.text}
+          </a>
+        </motion.li>
+      ))}
+    </ul>
 
-            {/* Mobile Contact */}
-            <div className="flex flex-col gap-3 mt-6 pt-4 border-t border-white/20">
-              <motion.a
-                href="tel:+998974906464"
-                className="text-yellow-600 font-semibold text-lg"
-                initial={{ opacity: 0, x: -20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 0.8 }}
-              >
-                +998 97 490 64 64
-              </motion.a>
-              <motion.a
-                href="https://t.me/sanjar6464"
-                className="text-white font-semibold text-lg"
-                initial={{ opacity: 0, x: -20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 0.9 }}
-              >
-                info@sanjar6464
-              </motion.a>
-            </div>
-          </motion.div>
-          )}
+    {/* LanguageSwitcher mobil versiyasi uchun */}
+    <div className="mt-4 flex justify-start">
+      <LanguageSwitcher />
+    </div>
+
+    {/* Mobile Contact */}
+    <div className="flex flex-col gap-3 mt-6 pt-4 border-t border-white/20">
+      <motion.a
+        href="tel:+998974906464"
+        className="text-yellow-600 font-semibold text-lg"
+        initial={{ opacity: 0, x: -20 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ delay: 0.8 }}
+      >
+        +998 97 490 64 64
+      </motion.a>
+      <motion.a
+        href="https://t.me/sanjar6464"
+        className="text-white font-semibold text-lg"
+        initial={{ opacity: 0, x: -20 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ delay: 0.9 }}
+      >
+        info@sanjar6464
+      </motion.a>
+    </div>
+  </motion.div>
+)}
+
         </div>
       </motion.nav>
 
