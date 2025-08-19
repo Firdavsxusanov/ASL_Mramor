@@ -12,7 +12,7 @@ import travertin4 from "../assets/travertin-4.jpg"
 import travertin3 from "../assets/travertin-3.jpg"
 
 import zinalar1 from "../assets/zinalar-1.jpg"
-import zinalar2 from "../assets/zinalar-2.jpg"
+import zinalar3 from "../assets/zinalar-3.jpg"
 
 import fantan from "../assets/fantan-4.jpg"
 const Rabota = () => {  
@@ -22,7 +22,7 @@ const Rabota = () => {
     travertin3,
     travertin4,
     zinalar1,
-    zinalar2,
+    zinalar3,
     fantan,
   ]
 
